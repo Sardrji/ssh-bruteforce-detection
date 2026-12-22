@@ -21,8 +21,10 @@ A simulated password-guessing attack over SSH against the account `victim` succe
 
     ALERT: victim from 127.0.0.1: 6 failures then success at 2026-12-22T17:53:17.908288+00:00
 
-![Attack evidence](attack-evidence.png)
-![Detection](09-detection.png)
+![Attack evidence](<img width="1331" height="876" alt="Screenshot 2026-12-22 233040" src="https://github.com/user-attachments/assets/7d9ca5a7-c2cb-467b-a218-40857ac74eef" />
+)
+![Detection](<img width="1332" height="880" alt="Screenshot 2026-12-22 232630" src="https://github.com/user-attachments/assets/ee001f6a-3d03-4bf2-bda4-30702646bc93" />
+)
 
 ## Recommended response
 On a real system I would:
