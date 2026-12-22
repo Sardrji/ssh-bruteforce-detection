@@ -1,0 +1,18 @@
+root@ubuntu:~$ cat evidence.log
+2026-12-22T17:27:57.694181+00:00 ubuntu sshd[1174]: Accepted password for root from 10.244.1.28 port 46008 ssh2
+2026-12-22T17:27:58.441049+00:00 ubuntu sshd[1219]: Accepted password for root from 10.244.1.28 port 46018 ssh2
+2026-12-22T17:27:58.980393+00:00 ubuntu sshd[1235]: Accepted password for root from 10.244.4.114 port 55412 ssh2
+2026-12-22T17:28:10.474897+00:00 ubuntu sshd[1345]: Accepted password for root from 10.244.1.28 port 60126 ssh2
+2026-12-22T17:38:10.249958+00:00 ubuntu sshd[2264]: Accepted password for root from 10.244.3.105 port 35224 ssh2
+2026-12-22T17:48:10.475127+00:00 ubuntu sshd[3172]: Accepted password for root from 10.244.3.104 port 41520 ssh2
+2026-12-22T17:52:30.292649+00:00 ubuntu sshd[3554]: Accepted password for root from 10.244.5.45 port 52384 ssh2
+2026-12-22T17:52:30.379762+00:00 ubuntu sshd[3557]: Accepted password for root from 10.244.5.45 port 52390 ssh2
+2026-12-22T17:53:11.841356+00:00 ubuntu useradd[5263]: new user: name=victim, UID=1001, GID=1001, home=/home/victim, shell=/bin/bash, from=/dev/pts/1
+2026-12-22T17:53:12.068193+00:00 ubuntu sshd[5277]: Failed password for victim from 127.0.0.1 port 60596 ssh2
+2026-12-22T17:53:13.247159+00:00 ubuntu sshd[5320]: Failed password for victim from 127.0.0.1 port 60600 ssh2
+2026-12-22T17:53:13.256906+00:00 ubuntu sshd[5320]: Failed password for victim from 127.0.0.1 port 60600 ssh2
+2026-12-22T17:53:14.411464+00:00 ubuntu sshd[5344]: Failed password for victim from 127.0.0.1 port 60616 ssh2
+2026-12-22T17:53:15.577389+00:00 ubuntu sshd[5368]: Failed password for victim from 127.0.0.1 port 60630 ssh2
+2026-12-22T17:53:16.743200+00:00 ubuntu sshd[5392]: Failed password for victim from 127.0.0.1 port 60640 ssh2
+2026-12-22T17:53:17.908288+00:00 ubuntu sshd[5416]: Accepted password for victim from 127.0.0.1 port 60646 ssh2
+2026-12-22T17:53:18.979815+00:00 ubuntu useradd[5440]: new user: name=backdoor, UID=1002, GID=1002, home=/home/backdoor, shell=/bin/sh, from=/dev/pts/1
